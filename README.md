@@ -77,9 +77,9 @@
 
 ## Notes
 
-<strong>The target of this repo is to make it easy for others to use LinuxCNC with Xenomai4. No waranty can be given!</strong>
+<strong>The target of this repo is to make it easy for others to use LinuxCNC with Xenomai4. No warranty.</strong>
 
-All instuctions in here base on the documentation on https://v4.xenomai.org/ with some quirks resolved.
+All instructions in here base on the documentation on https://v4.xenomai.org/ with some quirks resolved.
 
 Xenomai4 support got recently merged to master: https://github.com/LinuxCNC/linuxcnc/pull/3903
 
@@ -92,11 +92,14 @@ The only two drivers are availabe up to now for Xenimai3 and Xenomai4 are:
   - Driver matches upstream except OOB patches
   - Cards still on sale:
     - 82576
-    - I210
-    - I350
+    - I210: Tested, works, latency ~80us
+    - I350: Tested, works, latency ~80us
 - Intel e1000e
   - Driver matches upstream except OOB patches
-  - Works for tesing in qemu + virtmanager
+  - Works for testing in qemu + virtmanager
+  - Cards often found on mainboard:
+    - I217-LM: Tested, works, latency ~180us
+    - I218-LM: Tested, works, latency ~180us
 
 For details, read: ethernet.md
 
